@@ -119,10 +119,10 @@
       "offline": false,
       "lastReading": "2026-11-29T18:38:06.000Z",
       "reading": {
-        "pm25": 0.0,
+        "pm25": 0.1,
         "pm10": 0.0,
         "temp": 26.9,
-        "rh": 67,
+        "rh": 66,
         "pm25_raw": 0.0
       },
       "detailsUrl": "https://www.airgradient.com/map/",
@@ -233,7 +233,7 @@
         "pm10": 26.7,
         "temp": 26.7,
         "rh": 69,
-        "pm25_raw": 25.0
+        "pm25_raw": 26.8
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -302,8 +302,8 @@
       },
       "detailsUrl": "https://baliair.pages.dev",
       "pm25_corrected": true,
-      "excluded_from_avg": true,
-      "exclusion_reason": "indoor_suspected"
+      "excluded_from_avg": false,
+      "exclusion_reason": null
     },
     {
       "id": "airgradient-203997",
@@ -1027,8 +1027,8 @@
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
-      "excluded_from_avg": true,
-      "exclusion_reason": "indoor_suspected"
+      "excluded_from_avg": false,
+      "exclusion_reason": null
     },
     {
       "id": "airgradient-214627",
