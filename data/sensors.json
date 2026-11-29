@@ -249,13 +249,13 @@
       "lat": -8.574738,
       "lng": 115.214613,
       "offline": false,
-      "lastReading": "2026-11-29T09:56:56.000Z",
+      "lastReading": "2026-11-29T10:11:57.000Z",
       "reading": {
-        "pm25": 21.2,
-        "pm10": 41.5,
-        "temp": 30.9,
-        "rh": 57,
-        "pm25_raw": 34.7
+        "pm25": 19.0,
+        "pm10": 35.7,
+        "temp": 30.7,
+        "rh": 58,
+        "pm25_raw": 32.7
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -478,8 +478,8 @@
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
-      "excluded_from_avg": false,
-      "exclusion_reason": null
+      "excluded_from_avg": true,
+      "exclusion_reason": "outlier_high"
     },
     {
       "id": "airgradient-206564",
@@ -716,7 +716,7 @@
         "pm10": 18.7,
         "temp": 28.2,
         "rh": 69,
-        "pm25_raw": 18.0
+        "pm25_raw": 15.8
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
