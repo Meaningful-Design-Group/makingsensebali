@@ -1,0 +1,48 @@
+{
+  "linked_schemas": [
+    "environmental_observation-v1.0.0"
+  ],
+  "name": "Burning observation — Bali, Bali",
+  "description": "Regular occurance",
+  "primary_url": "https://planetai.fab.city/bali/profiles/AQ_20261128_984e2e21.json",
+  "latitude": -8.605263,
+  "longitude": 115.146673,
+  "geolocation": {
+    "lat": -8.605263,
+    "lon": 115.146673
+  },
+  "locality": "Cepaka",
+  "region": "Bali",
+  "country_name": "Indonesia",
+  "country_iso_3166": "ID",
+  "tags": [
+    "air_quality",
+    "environment",
+    "community_report",
+    "planet_ai",
+    "burning",
+    "source:web",
+    "severity:low",
+    "bioregion:indo_pacific_coral_triangle",
+    "bukit_pilot"
+  ],
+  "status": "active",
+  "date_added": "2026-11-28T00:00:00+00:00",
+  "observation_type": "photo",
+  "pollution_category": "burning",
+  "photo_path": "photos/AQ_20261128_984e2e21.jpg",
+  "data_source": "web",
+  "planet_ai_node": "bali.fab.city",
+  "bioregion": "indo_pacific_coral_triangle",
+  "action_cycle": {
+    "observation_timestamp": "2026-11-28T00:00:00+00:00",
+    "reported_timestamp": "2026-11-28T00:00:00+00:00",
+    "response_status": "reported"
+  },
+  "location_precision": "administrative_area",
+  "admin_area": {
+    "desa": "Cepaka",
+    "kecamatan": "Kediri",
+    "kabupaten": "Tabanan"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "linked_schemas": [
+    "environmental_observation-v1.0.0"
+  ],
+  "name": "Burning observation — Bukit, Bali",
+  "description": "Satu keluarga (4 orang) bawa sampah ditumpuk di motornya lalau dibuang di lahan kosong dan dibakar. Jumlah sampahnya sangat banyak. Saya sudah datangi ngomong baik baik, tetapi pelaku menjadi agresif kepada saya. Sampah plastik, bukan organik atau kayu. Ini sampah sehari hari",
+  "primary_url": "https://planetai.fab.city/bali/profiles/AQ_20261127_53eff131.json",
+  "latitude": -8.827109,
+  "longitude": 115.157091,
+  "geolocation": {
+    "lat": -8.827109,
+    "lon": 115.157091
+  },
+  "locality": "Ungasan",
+  "region": "Bali",
+  "country_name": "Indonesia",
+  "country_iso_3166": "ID",
+  "tags": [
+    "air_quality",
+    "environment",
+    "community_report",
+    "planet_ai",
+    "burning",
+    "source:web",
+    "severity:low",
+    "bioregion:indo_pacific_coral_triangle",
+    "bukit_pilot"
+  ],
+  "status": "active",
+  "date_added": "2026-11-27T00:00:00+00:00",
+  "observation_type": "photo",
+  "pollution_category": "burning",
+  "photo_path": "photos/AQ_20261127_53eff131.jpg",
+  "data_source": "web",
+  "planet_ai_node": "bali.fab.city",
+  "bioregion": "indo_pacific_coral_triangle",
+  "action_cycle": {
+    "observation_timestamp": "2026-11-27T00:00:00+00:00",
+    "reported_timestamp": "2026-11-27T00:00:00+00:00",
+    "response_status": "reported"
+  },
+  "location_precision": "administrative_area",
+  "admin_area": {
+    "desa": "Ungasan",
+    "kecamatan": "Kuta Selatan",
+    "kabupaten": "Badung"
+  }
+}
