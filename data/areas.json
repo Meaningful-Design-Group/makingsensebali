@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:59:34.146622+00:00",
+  "generated_at": "2026-12-18T02:17:18.180513+00:00",
   "areas": [
     {
       "locality": "Anaka Villa Pererenan",
@@ -10,15 +10,15 @@
         "burning": 3
       },
       "top_tags": [
-        "visible glow",
-        "faint smoke",
-        "open burning",
         "thick smoke",
         "burning trash",
-        "pile of debris"
+        "pile of debris",
+        "visible glow",
+        "faint smoke",
+        "open burning"
       ],
       "max_severity": "medium",
-      "pm25": 12.2,
+      "pm25": 11.9,
       "summary": null
     },
     {
@@ -80,19 +80,19 @@
       "report_count": 11,
       "categories": {
         "burning": 9,
-        "none": 1,
-        "trash": 1
+        "trash": 1,
+        "none": 1
       },
       "top_tags": [
         "visible smoke plume",
         "open burning",
         "open fire",
         "thick smoke",
-        "burning vegetation",
-        "waste area"
+        "waste area",
+        "bright orange flames"
       ],
       "max_severity": "medium",
-      "pm25": 5.1,
+      "pm25": 5.3,
       "summary": null
     },
     {
@@ -107,13 +107,13 @@
       "top_tags": [
         "open burning",
         "thick smoke plume",
-        "plume of white smoke",
-        "smoke plume",
+        "plume of smoke",
         "smoke rising from roadside",
-        "plume of smoke"
+        "plume of white smoke",
+        "smoke plume"
       ],
       "max_severity": "medium",
-      "pm25": 14.9,
+      "pm25": 13.6,
       "summary": null
     },
     {
@@ -126,7 +126,7 @@
       },
       "top_tags": [],
       "max_severity": null,
-      "pm25": 15.7,
+      "pm25": 13.1,
       "summary": null
     },
     {
@@ -138,15 +138,15 @@
         "burning": 4
       },
       "top_tags": [
+        "charred ground",
+        "burnt debris",
+        "dark ash",
         "small smoke plumes",
         "open burning",
-        "hazy atmosphere",
-        "thick smoke plume",
-        "smoke rising from roadside vegetation",
-        "localized burning"
+        "hazy atmosphere"
       ],
       "max_severity": "medium",
-      "pm25": 6.9,
+      "pm25": 10.2,
       "summary": null
     },
     {
@@ -155,20 +155,20 @@
       "lon": 115.099609,
       "report_count": 3,
       "categories": {
-        "burning": 1,
+        "none": 1,
         "trash": 1,
-        "none": 1
+        "burning": 1
       },
       "top_tags": [
-        "smoke haze in trees",
-        "atmospheric grayness",
+        "dense tropical foliage",
+        "green plants",
         "Accumulated trash",
         "Littered drainage ditch",
         "Evidence of burning debris",
         "Waste burning"
       ],
       "max_severity": "medium",
-      "pm25": 14.3,
+      "pm25": 13.9,
       "summary": null
     },
     {
@@ -198,14 +198,14 @@
       },
       "top_tags": [
         "burning trash",
-        "ash pile",
-        "smoke residue",
-        "open fire",
-        "small fire",
-        "smoke plume"
+        "open fire in barrel",
+        "burning debris",
+        "smoke",
+        "burning trash pile",
+        "smoke rising"
       ],
       "max_severity": "high",
-      "pm25": 16.0,
+      "pm25": 14.3,
       "summary": null
     },
     {
@@ -218,14 +218,14 @@
       },
       "top_tags": [
         "thick smoke",
-        "localized smoke",
         "atmospheric haze",
-        "small smoke plume",
-        "smoke plume rising from trees",
-        "visible smoke"
+        "localized smoke",
+        "dense smoke",
+        "low visibility",
+        "smoke plume rising from trees"
       ],
       "max_severity": "high",
-      "pm25": 14.1,
+      "pm25": 15.1,
       "summary": null
     },
     {
@@ -243,7 +243,7 @@
         "clear air"
       ],
       "max_severity": "low",
-      "pm25": 13.8,
+      "pm25": 12.8,
       "summary": null
     },
     {
@@ -261,7 +261,7 @@
         "burning plastic"
       ],
       "max_severity": "medium",
-      "pm25": 12.3,
+      "pm25": 10.9,
       "summary": null
     },
     {
@@ -271,9 +271,9 @@
       "report_count": 17,
       "categories": {
         "burning": 13,
-        "dust": 1,
-        "other": 1,
         "none": 1,
+        "other": 1,
+        "dust": 1,
         "construction": 1
       },
       "top_tags": [
@@ -282,10 +282,10 @@
         "atmospheric haze",
         "plume of smoke",
         "thick smoke",
-        "thick white smoke"
+        "smoke rising from field area"
       ],
       "max_severity": "medium",
-      "pm25": 13.6,
+      "pm25": 12.2,
       "summary": null
     },
     {
@@ -298,7 +298,7 @@
       },
       "top_tags": [],
       "max_severity": null,
-      "pm25": 12.1,
+      "pm25": 11.9,
       "summary": null
     },
     {
@@ -315,7 +315,7 @@
         "motorcycle riders"
       ],
       "max_severity": "medium",
-      "pm25": 14.9,
+      "pm25": 13.9,
       "summary": null
     },
     {
@@ -331,7 +331,7 @@
         "open burning"
       ],
       "max_severity": "medium",
-      "pm25": 5.1,
+      "pm25": 8.2,
       "summary": null
     },
     {
@@ -345,14 +345,14 @@
       },
       "top_tags": [
         "smoke plume",
+        "active flames",
+        "burning trash",
         "thick white smoke",
         "smoke rising from ground level",
-        "burning debris",
-        "trash pile",
-        "large pile of mixed waste"
+        "localized smoke plume"
       ],
       "max_severity": "high",
-      "pm25": 16.6,
+      "pm25": 13.9,
       "summary": null
     },
     {
@@ -361,22 +361,22 @@
       "lon": 115.162496,
       "report_count": 10,
       "categories": {
-        "trash": 3,
         "none": 3,
+        "trash": 3,
         "burning": 2,
-        "vehicle": 1,
-        "other": 1
+        "other": 1,
+        "vehicle": 1
       },
       "top_tags": [
         "various types of waste",
+        "large amount of trash",
+        "smoke visible",
         "motorbike smoke",
         "motorbike",
-        "dirt road",
-        "thick smoke plume",
-        "open burning"
+        "dirt road"
       ],
       "max_severity": "high",
-      "pm25": 6.9,
+      "pm25": 11.6,
       "summary": null
     },
     {
@@ -396,7 +396,7 @@
         "burning trash"
       ],
       "max_severity": "medium",
-      "pm25": 12.3,
+      "pm25": 11.1,
       "summary": null
     },
     {
@@ -411,13 +411,13 @@
       "top_tags": [
         "smoke rising",
         "burning debris",
-        "plume of white smoke",
-        "localized smoke source",
-        "residential street",
-        "pile of trash"
+        "dense foliage",
+        "dirt path",
+        "scattered litter",
+        "thick smoke"
       ],
       "max_severity": "medium",
-      "pm25": 11.2,
+      "pm25": 13.2,
       "summary": null
     },
     {
@@ -435,11 +435,11 @@
         "open burning",
         "smoke plume",
         "thick white smoke",
-        "rising smoke",
-        "localized smoke plume"
+        "localized smoke plume",
+        "smoke rising from ground"
       ],
       "max_severity": "medium",
-      "pm25": 15.3,
+      "pm25": 13.4,
       "summary": null
     },
     {
@@ -455,7 +455,7 @@
         "No active burning"
       ],
       "max_severity": "low",
-      "pm25": 18.4,
+      "pm25": 17.6,
       "summary": null
     },
     {
@@ -472,13 +472,13 @@
       "top_tags": [
         "smoke plume",
         "open burning",
-        "visible flames",
         "open fire",
+        "visible flames",
         "plume of smoke",
-        "smoke/haze"
+        "construction debris"
       ],
       "max_severity": "high",
-      "pm25": 15.8,
+      "pm25": 14.9,
       "summary": null
     },
     {
@@ -487,16 +487,16 @@
       "lon": 115.178418,
       "report_count": 2,
       "categories": {
-        "burning": 1,
-        "none": 1
+        "none": 1,
+        "burning": 1
       },
       "top_tags": [
-        "visible smoke plume",
-        "hazy atmosphere",
-        "localized burning",
         "Clear blue sky",
         "Building facade",
-        "Overhead utility wires"
+        "Overhead utility wires",
+        "visible smoke plume",
+        "hazy atmosphere",
+        "localized burning"
       ],
       "max_severity": "medium",
       "pm25": null,
@@ -518,7 +518,7 @@
         "smoke plume"
       ],
       "max_severity": "high",
-      "pm25": 6.9,
+      "pm25": 10.2,
       "summary": null
     },
     {
@@ -535,7 +535,7 @@
         "open burning"
       ],
       "max_severity": "medium",
-      "pm25": 22.9,
+      "pm25": 24.0,
       "summary": null
     },
     {
@@ -553,7 +553,7 @@
         "debris field"
       ],
       "max_severity": "medium",
-      "pm25": 10.7,
+      "pm25": 9.0,
       "summary": null
     },
     {
@@ -573,7 +573,7 @@
         "hazy atmosphere"
       ],
       "max_severity": "medium",
-      "pm25": 10.0,
+      "pm25": 9.0,
       "summary": null
     },
     {
@@ -605,13 +605,13 @@
       "top_tags": [
         "open burning",
         "plume of smoke",
-        "industrial smokestacks",
-        "factory building",
         "smoke rising from structures",
-        "haze"
+        "haze",
+        "thick smoke plume",
+        "visible fire source"
       ],
       "max_severity": "high",
-      "pm25": 13.2,
+      "pm25": 11.9,
       "summary": null
     },
     {
@@ -623,14 +623,14 @@
         "burning": 2
       },
       "top_tags": [
-        "plume of white smoke",
-        "smoke rising from ground",
         "smoke plume",
         "atmospheric haze",
-        "localized burning"
+        "localized burning",
+        "plume of white smoke",
+        "smoke rising from ground"
       ],
       "max_severity": "medium",
-      "pm25": 11.1,
+      "pm25": 9.0,
       "summary": null
     },
     {
@@ -642,11 +642,11 @@
         "trash": 2
       },
       "top_tags": [
-        "large pile of mixed waste",
-        "discarded trash",
         "scattered trash",
         "accumulated waste",
-        "dirt path"
+        "dirt path",
+        "large pile of mixed waste",
+        "discarded trash"
       ],
       "max_severity": "medium",
       "pm25": null,
@@ -670,7 +670,7 @@
         "ground debris"
       ],
       "max_severity": "medium",
-      "pm25": 20.9,
+      "pm25": 19.8,
       "summary": null
     },
     {
@@ -690,10 +690,10 @@
         "open fire",
         "thick smoke plume",
         "thick smoke",
-        "burning debris"
+        "visible flames"
       ],
       "max_severity": "high",
-      "pm25": 14.1,
+      "pm25": 12.3,
       "summary": null
     },
     {
@@ -710,7 +710,7 @@
         "waste area"
       ],
       "max_severity": "medium",
-      "pm25": 19.1,
+      "pm25": 12.6,
       "summary": null
     },
     {
@@ -723,7 +723,7 @@
       },
       "top_tags": [],
       "max_severity": null,
-      "pm25": 14.9,
+      "pm25": 13.9,
       "summary": null
     },
     {
@@ -735,12 +735,12 @@
         "burning": 2
       },
       "top_tags": [
-        "smoke rising",
-        "open fire pit",
-        "rustic hut",
         "smoke haze",
         "low-lying smoke",
-        "vegetation backdrop"
+        "vegetation backdrop",
+        "smoke rising",
+        "open fire pit",
+        "rustic hut"
       ],
       "max_severity": "medium",
       "pm25": null,
@@ -760,7 +760,7 @@
         "wisps of smoke"
       ],
       "max_severity": "medium",
-      "pm25": 8.2,
+      "pm25": 8.8,
       "summary": null
     },
     {
@@ -773,7 +773,7 @@
       },
       "top_tags": [],
       "max_severity": null,
-      "pm25": 22.3,
+      "pm25": 20.7,
       "summary": null
     },
     {
@@ -787,12 +787,12 @@
       },
       "top_tags": [
         "visible smoke plume",
-        "haze in the background",
         "open burning activity",
-        "roadside setting"
+        "roadside setting",
+        "haze in the background"
       ],
       "max_severity": "medium",
-      "pm25": 8.6,
+      "pm25": 6.6,
       "summary": null
     },
     {
@@ -826,7 +826,7 @@
         "fire"
       ],
       "max_severity": "high",
-      "pm25": 48.6,
+      "pm25": 41.3,
       "summary": null
     },
     {
@@ -846,7 +846,7 @@
         "visible flames"
       ],
       "max_severity": "high",
-      "pm25": 8.2,
+      "pm25": 7.0,
       "summary": null
     },
     {
@@ -862,7 +862,7 @@
         "smoke rising from ground level"
       ],
       "max_severity": "medium",
-      "pm25": 16.2,
+      "pm25": 16.8,
       "summary": null
     },
     {
@@ -879,7 +879,7 @@
         "pile of debris"
       ],
       "max_severity": "medium",
-      "pm25": 56.2,
+      "pm25": 40.1,
       "summary": null
     },
     {
@@ -895,7 +895,7 @@
         "smoke rising from residential area"
       ],
       "max_severity": "medium",
-      "pm25": 7.6,
+      "pm25": 12.7,
       "summary": null
     },
     {
@@ -912,7 +912,7 @@
         "smoke among palm trees"
       ],
       "max_severity": "medium",
-      "pm25": 8.2,
+      "pm25": 11.2,
       "summary": null
     },
     {
@@ -928,7 +928,7 @@
         "agricultural burning"
       ],
       "max_severity": "medium",
-      "pm25": 9.2,
+      "pm25": 10.3,
       "summary": null
     },
     {
@@ -941,14 +941,14 @@
       },
       "top_tags": [
         "smoke plume",
-        "smoldering debris",
-        "charred ground",
         "pile of black trash bags",
         "open burning activity",
-        "visible smoke plume"
+        "visible smoke plume",
+        "localized smoke source",
+        "tropical vegetation"
       ],
       "max_severity": "medium",
-      "pm25": 9.5,
+      "pm25": 10.3,
       "summary": null
     },
     {
@@ -961,15 +961,15 @@
         "trash": 2
       },
       "top_tags": [
-        "plastic waste",
-        "localized burning",
-        "localized smoke",
         "dense tropical foliage",
-        "large pile of mixed garbage",
-        "unmanaged dump site"
+        "plastic waste",
+        "localized smoke",
+        "localized burning",
+        "wisps of white smoke",
+        "localized smoke plume"
       ],
       "max_severity": "high",
-      "pm25": 17.5,
+      "pm25": 13.9,
       "summary": null
     },
     {
@@ -998,15 +998,15 @@
         "trash": 1
       },
       "top_tags": [
-        "thick smoke plume",
         "open fire",
         "burning debris",
-        "open burning",
+        "thick smoke plume",
         "smoke",
-        "smoke rising from ground level"
+        "open burning",
+        "small fire"
       ],
       "max_severity": "medium",
-      "pm25": 12.1,
+      "pm25": 10.6,
       "summary": null
     },
     {
@@ -1022,9 +1022,9 @@
         "scattered debris",
         "dry ground",
         "dock area",
-        "plume of white smoke",
-        "smoke rising from ground level",
-        "dense tropical foliage"
+        "visible smoke plume",
+        "burning activity",
+        "plume of white smoke"
       ],
       "max_severity": "medium",
       "pm25": null,
@@ -1049,7 +1049,7 @@
         "scattered debris"
       ],
       "max_severity": "medium",
-      "pm25": 11.8,
+      "pm25": 10.9,
       "summary": null
     },
     {
@@ -1063,15 +1063,15 @@
         "none": 1
       },
       "top_tags": [
-        "open burning",
         "smoke rising",
-        "visible smoke plume",
-        "pile of trash",
-        "very dark image",
-        "indistinct glow"
+        "open burning",
+        "open burning area",
+        "dry ground debris",
+        "large pile of mixed trash",
+        "visible smoke rising from the waste"
       ],
       "max_severity": "medium",
-      "pm25": 6.9,
+      "pm25": 11.6,
       "summary": null
     }
   ]
