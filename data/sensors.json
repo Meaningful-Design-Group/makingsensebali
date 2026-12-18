@@ -20,8 +20,8 @@
       },
       "detailsUrl": "https://smartcitizen.me/kits/19236",
       "pm25_corrected": false,
-      "excluded_from_avg": false,
-      "exclusion_reason": null
+      "excluded_from_avg": true,
+      "exclusion_reason": "indoor_suspected"
     },
     {
       "id": "sck-19600",
@@ -119,10 +119,10 @@
       "offline": false,
       "lastReading": "2026-12-18T07:56:02.000Z",
       "reading": {
-        "pm25": 0.4,
+        "pm25": 0.2,
         "pm10": 0.0,
-        "temp": 27.5,
-        "rh": 62,
+        "temp": 27.6,
+        "rh": 64,
         "pm25_raw": 0.0
       },
       "detailsUrl": "https://www.airgradient.com/map/",
@@ -369,7 +369,7 @@
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
       "excluded_from_avg": true,
-      "exclusion_reason": "outlier_high"
+      "exclusion_reason": "indoor_suspected"
     },
     {
       "id": "airgradient-204258",
@@ -848,7 +848,7 @@
         "pm10": 36.3,
         "temp": 27.0,
         "rh": 63,
-        "pm25_raw": 32.0
+        "pm25_raw": 33.8
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -896,8 +896,8 @@
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
-      "excluded_from_avg": true,
-      "exclusion_reason": "indoor_suspected"
+      "excluded_from_avg": false,
+      "exclusion_reason": null
     },
     {
       "id": "airgradient-213843",
@@ -940,8 +940,8 @@
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
-      "excluded_from_avg": true,
-      "exclusion_reason": "indoor_suspected"
+      "excluded_from_avg": false,
+      "exclusion_reason": null
     },
     {
       "id": "airgradient-213846",
@@ -956,7 +956,7 @@
       "reading": {
         "pm25": 0.7,
         "pm10": 0.0,
-        "temp": 30.0,
+        "temp": 30.2,
         "rh": 59,
         "pm25_raw": 0.0
       },
