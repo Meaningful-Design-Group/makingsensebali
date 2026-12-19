@@ -209,7 +209,7 @@
       "reading": {
         "pm25": 0.2,
         "pm10": 0.0,
-        "temp": 29.8,
+        "temp": 29.9,
         "rh": 64,
         "pm25_raw": 0.0
       },
@@ -302,8 +302,8 @@
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
-      "excluded_from_avg": false,
-      "exclusion_reason": null
+      "excluded_from_avg": true,
+      "exclusion_reason": "indoor_suspected"
     },
     {
       "id": "airgradient-204185",
@@ -669,7 +669,7 @@
       "lastReading": "2026-12-19T13:36:50.000Z",
       "reading": {
         "pm25": 0.0,
-        "pm10": 0.0,
+        "pm10": 1.5,
         "temp": 27.7,
         "rh": 72,
         "pm25_raw": 0.0
@@ -1023,7 +1023,7 @@
         "pm10": 0.0,
         "temp": 31.9,
         "rh": 57,
-        "pm25_raw": 0.0
+        "pm25_raw": 0.3
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
