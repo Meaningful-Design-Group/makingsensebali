@@ -121,7 +121,7 @@
       "reading": {
         "pm25": 0.0,
         "pm10": 0.0,
-        "temp": 27.0,
+        "temp": 26.9,
         "rh": 67,
         "pm25_raw": 0.0
       },
@@ -280,8 +280,8 @@
       },
       "detailsUrl": "https://baliair.pages.dev",
       "pm25_corrected": true,
-      "excluded_from_avg": true,
-      "exclusion_reason": "indoor_suspected"
+      "excluded_from_avg": false,
+      "exclusion_reason": null
     },
     {
       "id": "airgradient-203997",
@@ -294,8 +294,8 @@
       "offline": false,
       "lastReading": "2026-12-20T22:25:19.000Z",
       "reading": {
-        "pm25": 0.0,
-        "pm10": 0.0,
+        "pm25": 4.1,
+        "pm10": 9.5,
         "temp": 26.6,
         "rh": 71,
         "pm25_raw": 0.0
@@ -516,7 +516,7 @@
       "reading": {
         "pm25": 0.0,
         "pm10": 0.0,
-        "temp": 26.6,
+        "temp": 26.7,
         "rh": 71,
         "pm25_raw": 0.0
       },
@@ -1020,7 +1020,7 @@
       "lastReading": "2026-12-20T22:25:43.000Z",
       "reading": {
         "pm25": 0.0,
-        "pm10": 0.7,
+        "pm10": 0.8,
         "temp": 26.4,
         "rh": 74,
         "pm25_raw": 0.0
