@@ -20,8 +20,8 @@
       },
       "detailsUrl": "https://smartcitizen.me/kits/19236",
       "pm25_corrected": false,
-      "excluded_from_avg": true,
-      "exclusion_reason": "indoor_suspected"
+      "excluded_from_avg": false,
+      "exclusion_reason": null
     },
     {
       "id": "sck-19600",
@@ -249,13 +249,13 @@
       "lat": -8.574738,
       "lng": 115.214613,
       "offline": false,
-      "lastReading": "2026-12-20T14:50:04.000Z",
+      "lastReading": "2026-12-20T15:04:53.000Z",
       "reading": {
-        "pm25": 52.8,
-        "pm10": 74.5,
-        "temp": 29.7,
-        "rh": 60,
-        "pm25_raw": 66.5
+        "pm25": 43.5,
+        "pm10": 66.7,
+        "temp": 29.6,
+        "rh": 59,
+        "pm25_raw": 54.5
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -1005,8 +1005,8 @@
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
-      "excluded_from_avg": false,
-      "exclusion_reason": null
+      "excluded_from_avg": true,
+      "exclusion_reason": "outlier_high"
     },
     {
       "id": "airgradient-213850",
