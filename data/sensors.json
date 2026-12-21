@@ -328,28 +328,6 @@
       "exclusion_reason": "indoor_suspected"
     },
     {
-      "id": "airgradient-204186",
-      "rawId": 204186,
-      "source": "airgradient",
-      "sourceLabel": "AirGradient",
-      "name": "Pererenan",
-      "lat": -8.64472227054609,
-      "lng": 115.1254933477104,
-      "offline": false,
-      "lastReading": "2026-12-21T01:14:39.000Z",
-      "reading": {
-        "pm25": 118.3,
-        "pm10": 161.0,
-        "temp": 27.7,
-        "rh": 78,
-        "pm25_raw": 151.8
-      },
-      "detailsUrl": "https://www.airgradient.com/map/",
-      "pm25_corrected": true,
-      "excluded_from_avg": true,
-      "exclusion_reason": "outlier_high"
-    },
-    {
       "id": "airgradient-204258",
       "rawId": 204258,
       "source": "airgradient",
@@ -654,8 +632,8 @@
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
-      "excluded_from_avg": false,
-      "exclusion_reason": null
+      "excluded_from_avg": true,
+      "exclusion_reason": "indoor_suspected"
     },
     {
       "id": "airgradient-207087",
@@ -939,8 +917,8 @@
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
-      "excluded_from_avg": false,
-      "exclusion_reason": null
+      "excluded_from_avg": true,
+      "exclusion_reason": "indoor_suspected"
     },
     {
       "id": "airgradient-213846",
