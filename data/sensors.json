@@ -193,8 +193,8 @@
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
-      "excluded_from_avg": true,
-      "exclusion_reason": "indoor_suspected"
+      "excluded_from_avg": false,
+      "exclusion_reason": null
     },
     {
       "id": "airgradient-197980",
@@ -341,7 +341,7 @@
         "pm25": 0.2,
         "pm10": 0.3,
         "temp": 28.5,
-        "rh": 64,
+        "rh": 65,
         "pm25_raw": 0.0
       },
       "detailsUrl": "https://www.airgradient.com/map/",
@@ -384,7 +384,7 @@
       "reading": {
         "pm25": 0.1,
         "pm10": 0.0,
-        "temp": 27.3,
+        "temp": 27.5,
         "rh": 66,
         "pm25_raw": 0.0
       },
@@ -566,8 +566,8 @@
       },
       "detailsUrl": "https://snehankekre.com",
       "pm25_corrected": true,
-      "excluded_from_avg": false,
-      "exclusion_reason": null
+      "excluded_from_avg": true,
+      "exclusion_reason": "indoor_suspected"
     },
     {
       "id": "airgradient-206964",
@@ -668,11 +668,11 @@
       "offline": false,
       "lastReading": "2026-12-22T23:27:37.000Z",
       "reading": {
-        "pm25": 0.0,
-        "pm10": 0.0,
+        "pm25": 1.7,
+        "pm10": 3.8,
         "temp": 26.3,
-        "rh": 71,
-        "pm25_raw": 0.0
+        "rh": 70,
+        "pm25_raw": 3.8
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -698,8 +698,8 @@
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
-      "excluded_from_avg": true,
-      "exclusion_reason": "indoor_suspected"
+      "excluded_from_avg": false,
+      "exclusion_reason": null
     },
     {
       "id": "airgradient-208036",
@@ -977,7 +977,7 @@
       "reading": {
         "pm25": 0.1,
         "pm10": 0.0,
-        "temp": 28.6,
+        "temp": 28.5,
         "rh": 65,
         "pm25_raw": 0.0
       },
