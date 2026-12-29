@@ -10,13 +10,13 @@
       "name": "Ungasan Kit - TEST",
       "lat": -8.81983,
       "lng": 115.16657,
-      "lastReading": "2026-12-28T23:55:30Z",
+      "lastReading": "2026-12-29T00:10:30Z",
       "reading": {
-        "pm25": 11.4,
-        "pm10": 11.4,
-        "temp": 27.7,
-        "rh": 88.36,
-        "noise": 42.58
+        "pm25": 14.5,
+        "pm10": 14.5,
+        "temp": 27.98,
+        "rh": 88.76,
+        "noise": 45.56
       },
       "detailsUrl": "https://smartcitizen.me/kits/19236",
       "pm25_corrected": false,
@@ -763,8 +763,8 @@
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
-      "excluded_from_avg": false,
-      "exclusion_reason": null
+      "excluded_from_avg": true,
+      "exclusion_reason": "outlier_high"
     },
     {
       "id": "airgradient-208922",
@@ -803,7 +803,7 @@
         "pm10": 46.5,
         "temp": 29.1,
         "rh": 62,
-        "pm25_raw": 39.7
+        "pm25_raw": 32.0
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -909,7 +909,7 @@
       "offline": false,
       "lastReading": "2026-12-28T23:57:38.000Z",
       "reading": {
-        "pm25": 0.6,
+        "pm25": 0.7,
         "pm10": 0.0,
         "temp": 30.6,
         "rh": 60,
@@ -979,7 +979,7 @@
         "pm10": 43.7,
         "temp": 30.9,
         "rh": 59,
-        "pm25_raw": 35.7
+        "pm25_raw": 32.0
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
