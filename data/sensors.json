@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:15:59.031422+00:00",
+  "generated_at": "2026-12-31T17:31:13.784472+00:00",
   "count": 46,
   "sensors": [
     {
@@ -10,13 +10,13 @@
       "name": "Ungasan Kit - TEST",
       "lat": -8.81983,
       "lng": 115.16657,
-      "lastReading": "2026-12-31T17:15:00Z",
+      "lastReading": "2026-12-31T17:30:00Z",
       "reading": {
-        "pm25": 114.5,
-        "pm10": 114.5,
-        "temp": 26.07,
-        "rh": 89.06,
-        "noise": 39.83
+        "pm25": 164.3,
+        "pm10": 164.7,
+        "temp": 26.04,
+        "rh": 89.31,
+        "noise": 41.78
       },
       "detailsUrl": "https://smartcitizen.me/kits/19236",
       "pm25_corrected": false,
@@ -95,7 +95,7 @@
       "lat": -8.492994479130525,
       "lng": 115.30036092298013,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:52.000Z",
+      "lastReading": "2026-12-31T17:30:53.000Z",
       "reading": {
         "pm25": 0.2,
         "pm10": 0.0,
@@ -117,13 +117,13 @@
       "lat": -8.661245,
       "lng": 115.16204,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:04.000Z",
+      "lastReading": "2026-12-31T17:31:05.000Z",
       "reading": {
-        "pm25": 266.4,
-        "pm10": 295.0,
-        "temp": 30.1,
+        "pm25": 284.9,
+        "pm10": 308.2,
+        "temp": 30.0,
         "rh": 61,
-        "pm25_raw": 280.8
+        "pm25_raw": 296.2
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -139,13 +139,13 @@
       "lat": -8.59456160873381,
       "lng": 115.12636083931227,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:11.000Z",
+      "lastReading": "2026-12-31T17:30:11.000Z",
       "reading": {
-        "pm25": 108.7,
-        "pm10": 147.8,
+        "pm25": 100.3,
+        "pm10": 134.7,
         "temp": 27.1,
         "rh": 69,
-        "pm25_raw": 138.5
+        "pm25_raw": 127.8
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -161,13 +161,13 @@
       "lat": -8.50498,
       "lng": 115.25379,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:06.000Z",
+      "lastReading": "2026-12-31T17:31:07.000Z",
       "reading": {
-        "pm25": 69.1,
-        "pm10": 90.7,
-        "temp": 26.8,
+        "pm25": 70.9,
+        "pm10": 93.5,
+        "temp": 26.7,
         "rh": 68,
-        "pm25_raw": 88.0
+        "pm25_raw": 90.3
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -183,13 +183,13 @@
       "lat": -8.811206,
       "lng": 115.102523,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:28.000Z",
+      "lastReading": "2026-12-31T17:30:28.000Z",
       "reading": {
-        "pm25": 14.1,
-        "pm10": 27.7,
+        "pm25": 18.0,
+        "pm10": 35.5,
         "temp": 28.1,
         "rh": 68,
-        "pm25_raw": 27.2
+        "pm25_raw": 32.5
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -205,13 +205,13 @@
       "lat": -8.6158136,
       "lng": 115.1116163,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:39.000Z",
+      "lastReading": "2026-12-31T17:30:37.000Z",
       "reading": {
-        "pm25": 86.7,
-        "pm10": 114.0,
+        "pm25": 95.7,
+        "pm10": 124.8,
         "temp": 27.3,
         "rh": 67,
-        "pm25_raw": 110.3
+        "pm25_raw": 121.8
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -227,7 +227,7 @@
       "lat": -8.639718800071547,
       "lng": 115.13980229563802,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:32.000Z",
+      "lastReading": "2026-12-31T17:30:32.000Z",
       "reading": {
         "pm25": null,
         "pm10": null,
@@ -248,13 +248,13 @@
       "lat": -8.532428350421988,
       "lng": 115.23403561026724,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:25.000Z",
+      "lastReading": "2026-12-31T17:30:25.000Z",
       "reading": {
-        "pm25": 128.1,
-        "pm10": 171.0,
+        "pm25": 123.2,
+        "pm10": 166.7,
         "temp": 27.1,
         "rh": 67,
-        "pm25_raw": 163.0
+        "pm25_raw": 156.8
       },
       "detailsUrl": "https://baliair.pages.dev",
       "pm25_corrected": true,
@@ -270,13 +270,13 @@
       "lat": -8.6418293,
       "lng": 115.1994208,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:51.000Z",
+      "lastReading": "2026-12-31T17:30:51.000Z",
       "reading": {
-        "pm25": 214.0,
-        "pm10": 258.2,
-        "temp": 27.8,
+        "pm25": 208.3,
+        "pm10": 254.2,
+        "temp": 27.6,
         "rh": 67,
-        "pm25_raw": 244.2
+        "pm25_raw": 240.7
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -292,13 +292,13 @@
       "lat": -8.5677498,
       "lng": 115.2126491,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:18.000Z",
+      "lastReading": "2026-12-31T17:30:18.000Z",
       "reading": {
-        "pm25": 114.5,
-        "pm10": 150.3,
+        "pm25": 104.9,
+        "pm10": 139.5,
         "temp": 27.2,
         "rh": 65,
-        "pm25_raw": 145.5
+        "pm25_raw": 133.3
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -314,13 +314,13 @@
       "lat": -8.64472227054609,
       "lng": 115.1254933477104,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:06.000Z",
+      "lastReading": "2026-12-31T17:31:06.000Z",
       "reading": {
-        "pm25": 247.1,
-        "pm10": 277.8,
+        "pm25": 272.6,
+        "pm10": 299.3,
         "temp": 28.2,
         "rh": 66,
-        "pm25_raw": 264.3
+        "pm25_raw": 286.0
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -336,13 +336,13 @@
       "lat": -8.583793,
       "lng": 115.13047,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:44.000Z",
+      "lastReading": "2026-12-31T17:30:45.000Z",
       "reading": {
-        "pm25": 76.4,
-        "pm10": 99.0,
-        "temp": 27.6,
+        "pm25": 86.0,
+        "pm10": 112.3,
+        "temp": 27.5,
         "rh": 65,
-        "pm25_raw": 97.0
+        "pm25_raw": 109.2
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -358,13 +358,13 @@
       "lat": -8.604,
       "lng": 115.09066,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:26.000Z",
+      "lastReading": "2026-12-31T17:30:26.000Z",
       "reading": {
-        "pm25": 108.3,
-        "pm10": 141.3,
+        "pm25": 111.8,
+        "pm10": 148.3,
         "temp": 27.9,
         "rh": 64,
-        "pm25_raw": 137.5
+        "pm25_raw": 142.0
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -380,13 +380,13 @@
       "lat": -8.5453,
       "lng": 115.10704,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:38.000Z",
+      "lastReading": "2026-12-31T17:30:39.000Z",
       "reading": {
-        "pm25": 137.1,
-        "pm10": 178.7,
-        "temp": 27.1,
-        "rh": 65,
-        "pm25_raw": 174.3
+        "pm25": 132.9,
+        "pm10": 173.8,
+        "temp": 27.2,
+        "rh": 66,
+        "pm25_raw": 169.0
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -402,13 +402,13 @@
       "lat": -8.53992,
       "lng": 115.26745,
       "offline": false,
-      "lastReading": "2026-12-31T17:14:57.000Z",
+      "lastReading": "2026-12-31T17:30:57.000Z",
       "reading": {
-        "pm25": 105.0,
-        "pm10": 150.7,
-        "temp": 26.7,
+        "pm25": 89.1,
+        "pm10": 123.7,
+        "temp": 26.6,
         "rh": 66,
-        "pm25_raw": 133.5
+        "pm25_raw": 113.3
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -424,13 +424,13 @@
       "lat": -8.55929,
       "lng": 115.22366,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:03.000Z",
+      "lastReading": "2026-12-31T17:31:03.000Z",
       "reading": {
-        "pm25": 65.9,
-        "pm10": 85.0,
+        "pm25": 88.3,
+        "pm10": 116.2,
         "temp": 27.9,
         "rh": 62,
-        "pm25_raw": 83.3
+        "pm25_raw": 111.8
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -446,18 +446,18 @@
       "lat": -8.648348545374589,
       "lng": 115.1295409108198,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:14.000Z",
+      "lastReading": "2026-12-31T17:30:14.000Z",
       "reading": {
-        "pm25": 314.7,
-        "pm10": 331.0,
+        "pm25": 289.9,
+        "pm10": 315.3,
         "temp": 28.1,
         "rh": 65,
-        "pm25_raw": 320.3
+        "pm25_raw": 300.3
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
-      "excluded_from_avg": true,
-      "exclusion_reason": "outlier_high"
+      "excluded_from_avg": false,
+      "exclusion_reason": null
     },
     {
       "id": "airgradient-206952",
@@ -468,13 +468,13 @@
       "lat": -8.58191,
       "lng": 115.07198,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:14.000Z",
+      "lastReading": "2026-12-31T17:30:14.000Z",
       "reading": {
-        "pm25": 82.9,
-        "pm10": 107.5,
-        "temp": 27.7,
+        "pm25": 129.6,
+        "pm10": 177.3,
+        "temp": 27.6,
         "rh": 65,
-        "pm25_raw": 105.3
+        "pm25_raw": 164.7
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -490,13 +490,13 @@
       "lat": -8.6308,
       "lng": 115.15892,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:20.000Z",
+      "lastReading": "2026-12-31T17:30:20.000Z",
       "reading": {
-        "pm25": 177.2,
-        "pm10": 229.0,
+        "pm25": 228.9,
+        "pm10": 265.0,
         "temp": 29.1,
         "rh": 62,
-        "pm25_raw": 219.3
+        "pm25_raw": 252.8
       },
       "detailsUrl": "https://snehankekre.com",
       "pm25_corrected": true,
@@ -512,13 +512,13 @@
       "lat": -8.68279,
       "lng": 115.26208,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:12.000Z",
+      "lastReading": "2026-12-31T17:30:12.000Z",
       "reading": {
-        "pm25": 78.9,
-        "pm10": 104.8,
+        "pm25": 59.9,
+        "pm10": 80.3,
         "temp": 28.5,
         "rh": 68,
-        "pm25_raw": 100.5
+        "pm25_raw": 76.3
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -534,13 +534,13 @@
       "lat": -8.58406,
       "lng": 115.14273,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:57.000Z",
+      "lastReading": "2026-12-31T17:30:57.000Z",
       "reading": {
-        "pm25": 84.5,
-        "pm10": 111.0,
-        "temp": 27.5,
+        "pm25": 83.4,
+        "pm10": 109.2,
+        "temp": 27.6,
         "rh": 68,
-        "pm25_raw": 107.7
+        "pm25_raw": 106.3
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -556,13 +556,13 @@
       "lat": -8.63723,
       "lng": 115.10538,
       "offline": false,
-      "lastReading": "2026-12-31T17:14:57.000Z",
+      "lastReading": "2026-12-31T17:30:57.000Z",
       "reading": {
-        "pm25": 97.7,
-        "pm10": 131.7,
+        "pm25": 111.9,
+        "pm10": 150.2,
         "temp": 29.0,
         "rh": 62,
-        "pm25_raw": 123.8
+        "pm25_raw": 141.8
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -578,13 +578,13 @@
       "lat": -8.70913,
       "lng": 115.24927,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:52.000Z",
+      "lastReading": "2026-12-31T17:30:52.000Z",
       "reading": {
-        "pm25": 34.5,
-        "pm10": 57.7,
-        "temp": 29.4,
-        "rh": 63,
-        "pm25_raw": 46.3
+        "pm25": 44.1,
+        "pm10": 67.8,
+        "temp": 29.3,
+        "rh": 64,
+        "pm25_raw": 55.8
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -600,13 +600,13 @@
       "lat": -8.5975721,
       "lng": 115.0938161,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:11.000Z",
+      "lastReading": "2026-12-31T17:31:11.000Z",
       "reading": {
-        "pm25": 110.4,
-        "pm10": 147.7,
+        "pm25": 115.1,
+        "pm10": 157.2,
         "temp": 26.4,
-        "rh": 67,
-        "pm25_raw": 140.5
+        "rh": 69,
+        "pm25_raw": 146.7
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -622,13 +622,13 @@
       "lat": -8.636541912682373,
       "lng": 115.12191890127745,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:05.000Z",
+      "lastReading": "2026-12-31T17:31:05.000Z",
       "reading": {
-        "pm25": 116.5,
-        "pm10": 161.8,
+        "pm25": 214.9,
+        "pm10": 268.5,
         "temp": 29.2,
         "rh": 63,
-        "pm25_raw": 147.8
+        "pm25_raw": 244.7
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -644,13 +644,13 @@
       "lat": -8.5756,
       "lng": 115.09453,
       "offline": false,
-      "lastReading": "2026-12-31T17:14:59.000Z",
+      "lastReading": "2026-12-31T17:30:59.000Z",
       "reading": {
-        "pm25": 124.7,
-        "pm10": 163.3,
+        "pm25": 149.0,
+        "pm10": 198.0,
         "temp": 27.5,
-        "rh": 67,
-        "pm25_raw": 158.7
+        "rh": 66,
+        "pm25_raw": 189.5
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -666,7 +666,7 @@
       "lat": -8.81882,
       "lng": 115.08806,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:09.000Z",
+      "lastReading": "2026-12-31T17:31:10.000Z",
       "reading": {
         "pm25": null,
         "pm10": null,
@@ -687,13 +687,13 @@
       "lat": -8.61547230984476,
       "lng": 115.09666246870226,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:45.000Z",
+      "lastReading": "2026-12-31T17:30:46.000Z",
       "reading": {
-        "pm25": 109.2,
-        "pm10": 143.7,
+        "pm25": 88.9,
+        "pm10": 117.5,
         "temp": 27.1,
         "rh": 69,
-        "pm25_raw": 139.2
+        "pm25_raw": 113.3
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -709,13 +709,13 @@
       "lat": -8.61836,
       "lng": 115.15169,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:05.000Z",
+      "lastReading": "2026-12-31T17:31:08.000Z",
       "reading": {
-        "pm25": 163.7,
-        "pm10": 214.5,
+        "pm25": 161.4,
+        "pm10": 210.7,
         "temp": 28.8,
-        "rh": 62,
-        "pm25_raw": 207.8
+        "rh": 63,
+        "pm25_raw": 205.0
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -731,13 +731,13 @@
       "lat": -8.62221,
       "lng": 115.14659,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:11.000Z",
+      "lastReading": "2026-12-31T17:30:12.000Z",
       "reading": {
-        "pm25": 159.7,
-        "pm10": 210.8,
-        "temp": 27.7,
-        "rh": 62,
-        "pm25_raw": 202.7
+        "pm25": 146.3,
+        "pm10": 193.2,
+        "temp": 27.6,
+        "rh": 64,
+        "pm25_raw": 185.8
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -753,13 +753,13 @@
       "lat": -8.5205373,
       "lng": 115.2348541,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:46.000Z",
+      "lastReading": "2026-12-31T17:30:46.000Z",
       "reading": {
-        "pm25": 103.7,
-        "pm10": 139.0,
-        "temp": 25.8,
+        "pm25": 103.4,
+        "pm10": 140.7,
+        "temp": 25.6,
         "rh": 69,
-        "pm25_raw": 132.2
+        "pm25_raw": 131.8
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -775,13 +775,13 @@
       "lat": -8.62458,
       "lng": 115.12049,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:27.000Z",
+      "lastReading": "2026-12-31T17:30:28.000Z",
       "reading": {
-        "pm25": 95.5,
-        "pm10": 125.8,
+        "pm25": 110.9,
+        "pm10": 147.3,
         "temp": 28.5,
         "rh": 64,
-        "pm25_raw": 121.2
+        "pm25_raw": 140.8
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -797,13 +797,13 @@
       "lat": -8.8122,
       "lng": 115.11965,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:39.000Z",
+      "lastReading": "2026-12-31T17:30:39.000Z",
       "reading": {
-        "pm25": 38.8,
-        "pm10": 60.3,
+        "pm25": 46.7,
+        "pm10": 70.2,
         "temp": 27.6,
         "rh": 68,
-        "pm25_raw": 49.7
+        "pm25_raw": 59.5
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -819,13 +819,13 @@
       "lat": -8.623027,
       "lng": 115.116678,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:21.000Z",
+      "lastReading": "2026-12-31T17:30:21.000Z",
       "reading": {
-        "pm25": 91.0,
-        "pm10": 117.8,
-        "temp": 29.2,
+        "pm25": 113.4,
+        "pm10": 147.7,
+        "temp": 29.1,
         "rh": 62,
-        "pm25_raw": 115.3
+        "pm25_raw": 143.7
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -841,13 +841,13 @@
       "lat": -8.387209,
       "lng": 115.2744014,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:24.000Z",
+      "lastReading": "2026-12-31T17:30:24.000Z",
       "reading": {
-        "pm25": 43.4,
-        "pm10": 66.3,
-        "temp": 25.0,
-        "rh": 67,
-        "pm25_raw": 55.2
+        "pm25": 46.8,
+        "pm10": 68.8,
+        "temp": 24.9,
+        "rh": 68,
+        "pm25_raw": 59.7
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -863,13 +863,13 @@
       "lat": -8.353165,
       "lng": 115.308942,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:07.000Z",
+      "lastReading": "2026-12-31T17:31:08.000Z",
       "reading": {
-        "pm25": 28.1,
-        "pm10": 50.2,
+        "pm25": 34.7,
+        "pm10": 55.7,
         "temp": 24.6,
-        "rh": 66,
-        "pm25_raw": 41.5
+        "rh": 67,
+        "pm25_raw": 46.7
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -885,13 +885,13 @@
       "lat": -8.628644,
       "lng": 115.113773,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:41.000Z",
+      "lastReading": "2026-12-31T17:30:42.000Z",
       "reading": {
-        "pm25": 0.8,
-        "pm10": 1.0,
+        "pm25": 0.7,
+        "pm10": 0.7,
         "temp": 28.8,
         "rh": 63,
-        "pm25_raw": 1.0
+        "pm25_raw": 0.7
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -907,13 +907,13 @@
       "lat": -8.672693,
       "lng": 115.210323,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:42.000Z",
+      "lastReading": "2026-12-31T17:30:42.000Z",
       "reading": {
-        "pm25": 257.8,
-        "pm10": 287.0,
-        "temp": 28.1,
-        "rh": 67,
-        "pm25_raw": 273.5
+        "pm25": 223.9,
+        "pm10": 260.8,
+        "temp": 28.0,
+        "rh": 66,
+        "pm25_raw": 250.0
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -929,13 +929,13 @@
       "lat": -8.539764,
       "lng": 115.30332,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:13.000Z",
+      "lastReading": "2026-12-31T17:30:13.000Z",
       "reading": {
-        "pm25": 138.1,
-        "pm10": 184.8,
-        "temp": 28.6,
+        "pm25": 144.5,
+        "pm10": 193.0,
+        "temp": 28.5,
         "rh": 62,
-        "pm25_raw": 175.2
+        "pm25_raw": 183.3
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -951,13 +951,13 @@
       "lat": -8.65812,
       "lng": 115.15206,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:29.000Z",
+      "lastReading": "2026-12-31T17:30:29.000Z",
       "reading": {
-        "pm25": 250.4,
-        "pm10": 278.2,
+        "pm25": 268.8,
+        "pm10": 294.0,
         "temp": 31.1,
         "rh": 58,
-        "pm25_raw": 267.2
+        "pm25_raw": 282.8
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -973,13 +973,13 @@
       "lat": -8.56382,
       "lng": 115.27377,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:14.000Z",
+      "lastReading": "2026-12-31T17:30:14.000Z",
       "reading": {
-        "pm25": 119.2,
-        "pm10": 162.5,
+        "pm25": 136.8,
+        "pm10": 183.0,
         "temp": 27.8,
-        "rh": 64,
-        "pm25_raw": 151.3
+        "rh": 65,
+        "pm25_raw": 173.8
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -995,13 +995,13 @@
       "lat": -8.826522,
       "lng": 115.09825,
       "offline": false,
-      "lastReading": "2026-12-31T17:15:28.000Z",
+      "lastReading": "2026-12-31T17:30:28.000Z",
       "reading": {
-        "pm25": 15.1,
-        "pm10": 29.5,
+        "pm25": 12.0,
+        "pm10": 23.8,
         "temp": 27.0,
         "rh": 69,
-        "pm25_raw": 29.2
+        "pm25_raw": 23.2
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
