@@ -10,18 +10,18 @@
       "name": "Ungasan Kit - TEST",
       "lat": -8.81983,
       "lng": 115.16657,
-      "lastReading": "2027-01-02T09:26:42Z",
+      "lastReading": "2027-01-02T09:41:42Z",
       "reading": {
-        "pm25": 4.6,
-        "pm10": 5.1,
-        "temp": 34.28,
-        "rh": 64.16,
-        "noise": 49.17
+        "pm25": 6.8,
+        "pm10": 6.8,
+        "temp": 33.34,
+        "rh": 67.37,
+        "noise": 57.11
       },
       "detailsUrl": "https://smartcitizen.me/kits/19236",
       "pm25_corrected": false,
-      "excluded_from_avg": true,
-      "exclusion_reason": "indoor_suspected"
+      "excluded_from_avg": false,
+      "exclusion_reason": null
     },
     {
       "id": "sck-19600",
@@ -119,10 +119,10 @@
       "offline": false,
       "lastReading": "2027-01-02T09:29:55.000Z",
       "reading": {
-        "pm25": 1.0,
+        "pm25": 1.1,
         "pm10": 0.0,
         "temp": 32.6,
-        "rh": 55,
+        "rh": 54,
         "pm25_raw": 0.0
       },
       "detailsUrl": "https://www.airgradient.com/map/",
@@ -165,7 +165,7 @@
       "reading": {
         "pm25": 0.3,
         "pm10": 0.0,
-        "temp": 30.3,
+        "temp": 30.2,
         "rh": 63,
         "pm25_raw": 0.0
       },
@@ -430,7 +430,7 @@
         "pm10": 0.0,
         "temp": 31.3,
         "rh": 58,
-        "pm25_raw": 0.0
+        "pm25_raw": 2.8
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
@@ -538,7 +538,7 @@
       "reading": {
         "pm25": 1.6,
         "pm10": 0.0,
-        "temp": 34.5,
+        "temp": 34.2,
         "rh": 48,
         "pm25_raw": 0.0
       },
@@ -588,8 +588,8 @@
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
-      "excluded_from_avg": true,
-      "exclusion_reason": "indoor_suspected"
+      "excluded_from_avg": false,
+      "exclusion_reason": null
     },
     {
       "id": "airgradient-207928",
@@ -610,8 +610,8 @@
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
-      "excluded_from_avg": false,
-      "exclusion_reason": null
+      "excluded_from_avg": true,
+      "exclusion_reason": "indoor_suspected"
     },
     {
       "id": "airgradient-208036",
@@ -632,8 +632,8 @@
       },
       "detailsUrl": "https://www.airgradient.com/map/",
       "pm25_corrected": true,
-      "excluded_from_avg": true,
-      "exclusion_reason": "indoor_suspected"
+      "excluded_from_avg": false,
+      "exclusion_reason": null
     },
     {
       "id": "airgradient-208245",
@@ -648,7 +648,7 @@
       "reading": {
         "pm25": 1.1,
         "pm10": 0.0,
-        "temp": 32.8,
+        "temp": 32.7,
         "rh": 54,
         "pm25_raw": 0.0
       },
